@@ -9,4 +9,4 @@ Allow: /
 
 Sitemap: https://budongsanmarket.co.kr/sitemap.xml
 
-#DaumWebMasterTool:d7de4429a56aafb78f814e3eef313b7163505371bbd64ffbb64cacdc465c6310
+#DaumWebMasterTool:d7de4429a56aafb78f814e3eef313b7163505371bbd64ffbb64cacdc465c6310:uEwY9d4V/BGPkzpGIDivrQ==
