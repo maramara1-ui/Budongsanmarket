@@ -3,9 +3,13 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://budongsanmarket.co.kr/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://budongsanmarket.co.kr/images/re-8.jpg</image:loc>
+      <image:title>주택공급 통합지원센터 11일 출범…미분양 매입확약 최대 100%</image:title>
+    </image:image>
     <image:image>
       <image:loc>https://budongsanmarket.co.kr/images/re-7.jpg</image:loc>
       <image:title>공장 하나가 지키는 지역 경제…제조기업 성실납세의 무게</image:title>
