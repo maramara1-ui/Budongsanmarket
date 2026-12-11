@@ -3,9 +3,13 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://budongsanmarket.co.kr/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://budongsanmarket.co.kr/images/re-9.jpg</image:loc>
+      <image:title>결혼 전 소형주택 1채씩 있어도 청약 땐 무주택…특공 기회도 넓힌다</image:title>
+    </image:image>
     <image:image>
       <image:loc>https://budongsanmarket.co.kr/images/re-8.jpg</image:loc>
       <image:title>주택공급 통합지원센터 11일 출범…미분양 매입확약 최대 100%</image:title>
